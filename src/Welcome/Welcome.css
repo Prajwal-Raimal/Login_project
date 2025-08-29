@@ -1,0 +1,71 @@
+.welcome-main{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg,#4a00e0,#8e2de2,#ff0099);
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+}
+
+.welcome-div{
+    width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.1);
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    text-transform: capitalize;
+}
+
+.card-left{
+    color: #ffffff;
+}
+
+.card-left h1{
+    margin: 0;
+    font-size: 32px;
+    font-weight: 700;
+    position: relative;
+    top: -25px;
+}
+
+.card-left p{
+    margin-top: 15px;
+    font-size: 18px;
+    line-height: 0.6;
+}
+
+.card-right{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.card-right img{
+    width: 143px;
+    border-radius: 50%;
+}
+
+.card-right button{
+    background: #ff4d4d;
+    color: #ffffff;
+    font-size: 16px;
+   font-weight: 600;
+   border: none;
+   padding: 12px 30px;
+   border-radius: 12px;
+   cursor: pointer;
+   box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+   transition: background 0.3s ease;
+}
+
+.card-right button:hover{
+    background: #e60000;
+}
